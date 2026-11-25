@@ -66,7 +66,7 @@
 
 AgentBlock, built by Ingenious AI, provides a one‑click blocking kit that stops known AI agents and web‑scraping bots from accessing small‑business websites. It maintains a versioned database of identified agents, offering policies to block or watch them, and delivers the kit via a Cloudflare Worker, WordPress plugin, or JavaScript snippet. The service includes real‑time audit traces, detailed documentation, and pricing plans for various needs.
 
-**Areas:** Company · AI · Security · Blocking · Web
+**Areas:** Company · Artificial Intelligence · Security · Blocking · Web
 
 ## AgentBlock (Ingenious AI) on APIs.io
 
@@ -124,25 +124,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.9** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 38.7** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 67.9 |
 | Contract quality | 34.6 |
-| Contract governance | 79.1 |
-| Operational transparency | 29.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 73.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | verified |
@@ -161,6 +161,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
